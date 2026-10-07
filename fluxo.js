@@ -1,0 +1,1 @@
+/* Demonstração visual: operações desativadas. */
